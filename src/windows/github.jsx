@@ -4,20 +4,21 @@ import Macwindow from "./macwindow.jsx";
 
 const Gitcard =({data =  {
     id : 1,
+    image : "",
     title : "",
     description : "",
-    tag : [],
+    tags : [],
     repolink : "",
     demolink : ""
 
 }})=>{
     return <div className="gitcard">
-        <img src={data.img} alt="" />
+        <img src={data.image} alt="" />
         <h1>{data.title}</h1>
         <p>{data.description}</p>
         <div className="tags">
             {
-            data.tag.map(tag => <p className='tag'>{tag}</p>)
+            data.tags.map(tags => <p className='tag'>{tags}</p>)
             }
         </div>
         <div className="urls">
@@ -32,7 +33,10 @@ const github = () => {
     <Macwindow >  
         <div className="card">
             {githubData.map(project =>{
-                return <Gitcard data={project}/>
+                return <div>
+                    <Gitcard data={project} />
+                </div>
+              
             })}
         </div>
     </Macwindow>

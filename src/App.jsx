@@ -9,7 +9,7 @@ const App = () => {
   <main>
     <Nav />
     <Dock />
-    <Github />
+    <Github />    
   </main>
  </>
   )
