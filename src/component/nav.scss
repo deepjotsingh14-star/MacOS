@@ -1,0 +1,33 @@
+@font-face {
+    font-family: ios;
+    src: url(/fonts/sfbold.woff2);
+}
+p
+{
+    font-size: 0.9rem;
+    font-family: ios;
+    color: white;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.3rem;
+//          background: rgba(255, 255, 255, 0.15); /* glass color */
+//   backdrop-filter: blur(16px);
+//   -webkit-backdrop-filter: blur(16px);
+
+//  border-bottom:1px solid rgba(255, 255, 255, 0.25) ;
+ 
+    .left{
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+        justify-content: center;
+    }
+    .right{
+        display: flex;
+         gap: 1rem;
+        align-items: center;
+        justify-content: center;
+    }
+}
